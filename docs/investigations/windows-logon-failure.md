@@ -21,7 +21,7 @@ Test procedure
     Made a few incorrect-password attempts against the dedicated test account, avoiding account lockout.
     Checked the resulting event in Wazuh.
 
-# Evidence
+![Wazuh alert for the failed Windows logon](../../screenshots/failed-logon-alert-redacted.png)
 
 Fill these from the event details—do not guess:
 
