@@ -1,0 +1,12 @@
+*.vmdk
+*.vmsd
+*.vmsn
+*.vmem
+*.nvram
+*.iso
+wazuh-passwords.txt
+.env
+*.key
+*.pem
+secrets/
+private-logs/
